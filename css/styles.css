@@ -13,3 +13,7 @@ p {
     font-family: 'Courier New', Courier, monospace;
     font-size: 15px;
 }
+
+body {
+    background-color: #e60404;
+}
